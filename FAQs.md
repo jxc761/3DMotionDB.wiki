@@ -64,4 +64,19 @@ We don't care how to make 3d model right now. But sometimes we may need to use i
 Manual
 http://www.sketchup.com/intl/en/developer/index
 
+###Motion Blur
 
+* Motion Blur in Maxwell 
+
+  http://support.nextlimit.com/display/maxwelldocs/Motion+Blur
+
+* Papers:
+
+  I hope these articles can help you get some idea about the challenges in motion blur.
+
+
+  [1] MCGUIRE M., HENNESSY P., BUKOWSKI M., OSMAN B., A reconstruction filter for plausible motion blur. In I3D(2012)
+
+  [2]NAVARRO F., SERÓN F. J., GUTIERREZ D., Motion blur rendering: State of the art. Computer Graphics Forum 30, 1(2011)
+
+  [3]Jean-Philippe Guertin, Morgan McGuire, Derek Nowrouzezahrai,A Fast and Stable Feature-Aware Motion Blur Filter, In HPG(2014)
