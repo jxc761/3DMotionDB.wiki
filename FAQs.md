@@ -80,3 +80,13 @@ http://www.sketchup.com/intl/en/developer/index
   [2]NAVARRO F., SERÓN F. J., GUTIERREZ D., Motion blur rendering: State of the art. Computer Graphics Forum 30, 1(2011)
 
   [3]Jean-Philippe Guertin, Morgan McGuire, Derek Nowrouzezahrai,A Fast and Stable Feature-Aware Motion Blur Filter, In HPG(2014)
+
+### Articles about plugin development
+
+[1] Sharing data between SketchUp Ruby and Javascript
+
+http://sketchupapi.blogspot.com/2008/02/sharing-data-between-sketchup-ruby-and.html
+
+[2] SketchUp Ruby Interface to JavaScript
+
+http://www.martinrinehart.com/models/rubies/ruby2javascript_javascript2ruby.html
